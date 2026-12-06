@@ -22,6 +22,13 @@ no telemetry, and no hosted service.
   and any number of custom roles can be added as markdown role files
   (`.agents/roles/*.md` per project, `~/.agents/roles/` for all projects).
 
+- **[bleat](https://github.com/goatherdai/bleat)** — a git-native issue
+  tracker. Issues ride with the repository as tracked files
+  (`.issues/<id>.json`): no server, no database, and claims, comments, and
+  close reasons show up in the PR diff a reviewer already reads. yaah
+  dogfoods it for its own tracking; a one-time lossless `bleat import`
+  migrates an existing bd/beads store.
+
 - **The pasture** — where the herd works:
 
   - **[goatherd-kernel](https://github.com/goatherdai/goatherd-kernel)** — the layer
