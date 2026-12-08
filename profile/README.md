@@ -24,8 +24,7 @@ no telemetry, and no hosted service.
 
 - **[bleat](https://github.com/goatherdai/bleat)** — a git-native issue
   tracker. Issues ride with the repository as tracked files
-  (`.issues/<id>.json`): no server, no database, and claims, comments, and
-  close reasons show up in the PR diff a reviewer already reads. yaah
+  (`.issues/<id>.json`): no server and no database. yaah
   dogfoods it for its own tracking; a one-time lossless `bleat import`
   migrates an existing bd/beads store.
 
